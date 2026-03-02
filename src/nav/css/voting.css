@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Montserrat:wght@400;500;600&display=swap');
+
+:root {
+  --ferrari-red: #E10600;
+  --dark-red: #B30000;
+  --black: #0b0b0b;
+  --soft-black: #151515;
+  --grey: #2a2a2a;
+  --white: #ffffff;
+  --light-text: #bbbbbb;
+}
+
+/* ================= CONTAINER ================= */
+
+.voting-container {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 3rem;
+  background: var(--grey);
+  border-radius: 18px;
+
+  border: 1px solid transparent;
+  transition: 0.4s ease;
+
+  font-family: 'Montserrat', sans-serif;
+}
+
+.voting-container:hover {
+  border: 1px solid var(--ferrari-red);
+  box-shadow: 0 0 40px rgba(225,6,0,0.25);
+}
+
+/* ================= HEADLINE ================= */
+
+.ct-headline {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.3rem;
+  font-weight: 800;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.ct-headline span {
+  color: var(--ferrari-red);
+  text-shadow: 0 0 20px rgba(225,6,0,0.6);
+}
+
+/* ================= TABLE ================= */
+
+.voting-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Header */
+
+.table-header {
+  background: var(--soft-black);
+  padding: 1rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--light-text);
+  border-bottom: 2px solid var(--ferrari-red);
+  text-align: left;
+}
+
+/* Table Data */
+
+.table-data {
+  padding: 1.2rem;
+  border-bottom: 1px solid #333;
+  color: var(--white);
+  vertical-align: middle;
+}
+
+.voting-table tbody tr:last-child .table-data {
+  border-bottom: none;
+}
+
+.voting-table tbody tr {
+  transition: 0.3s ease;
+}
+
+.voting-table tbody tr:hover {
+  background: var(--soft-black);
+}
+
+/* ================= MEMBER IMAGE ================= */
+
+.member-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+
+  border: 2px solid var(--ferrari-red);
+  box-shadow: 0 0 15px rgba(225,6,0,0.5);
+}
+
+/* ================= CUSTOM RADIO ================= */
+
+.vote-radio {
+  appearance: none;
+  width: 1.6em;
+  height: 1.6em;
+  border-radius: 50%;
+  border: 2px solid #444;
+  display: grid;
+  place-content: center;
+  cursor: pointer;
+  background: #111;
+  transition: 0.3s ease;
+}
+
+.vote-radio::before {
+  content: "";
+  width: 0.9em;
+  height: 0.9em;
+  border-radius: 50%;
+  transform: scale(0);
+  transition: transform 0.15s ease-in-out;
+  box-shadow: inset 1em 1em var(--ferrari-red);
+}
+
+.vote-radio:checked {
+  border-color: var(--ferrari-red);
+  box-shadow: 0 0 15px rgba(225,6,0,0.6);
+}
+
+.vote-radio:checked::before {
+  transform: scale(1);
+}
+
+/* ================= SUBMIT BUTTON ================= */
+
+.submit-vote-button {
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  margin-top: 2rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  color: white;
+
+  background: var(--ferrari-red);
+  transition: 0.3s ease;
+}
+
+.submit-vote-button:hover:not(:disabled) {
+  background: var(--dark-red);
+  box-shadow: 0 0 30px rgba(225,6,0,0.6);
+  transform: translateY(-3px);
+}
+
+.submit-vote-button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.submit-vote-button:disabled {
+  background: #333;
+  cursor: not-allowed;
+}
+
+/* ================= STATES ================= */
+
+.loading-container,
+.error-container {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1rem;
+  color: var(--light-text);
+  background: var(--grey);
+  border-radius: 16px;
+  max-width: 1000px;
+  margin: 60px auto;
+  border: 1px solid #333;
+}
+
+.error-container {
+  color: var(--ferrari-red);
+  border: 1px solid var(--ferrari-red);
+  box-shadow: 0 0 20px rgba(225,6,0,0.3);
+}

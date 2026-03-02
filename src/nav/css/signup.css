@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Montserrat:wght@400;500;600&display=swap');
+
+:root {
+  --ferrari-red: #E10600;
+  --dark-red: #B30000;
+  --black: #0b0b0b;
+  --soft-black: #151515;
+  --grey: #2a2a2a;
+  --white: #ffffff;
+  --light-text: #bbbbbb;
+}
+
+/* ================= PAGE WRAPPER ================= */
+
+.signup-page-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 80px);
+  padding: 40px 20px;
+
+  background:
+    radial-gradient(circle at center, rgba(225,6,0,0.25), transparent 60%),
+    linear-gradient(180deg, #000000 0%, #0f0f0f 100%);
+
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* ================= CARD ================= */
+
+.signup-container {
+  background: var(--grey);
+  padding: 3.5rem 3rem;
+  border-radius: 18px;
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+
+  border: 1px solid transparent;
+  transition: 0.4s ease;
+}
+
+.signup-container:hover {
+  border: 1px solid var(--ferrari-red);
+  box-shadow: 0 0 40px rgba(225,6,0,0.25);
+}
+
+/* ================= TITLE ================= */
+
+.signup-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 2rem;
+}
+
+.signup-title span {
+  color: var(--ferrari-red);
+  text-shadow: 0 0 20px rgba(225,6,0,0.6);
+}
+
+/* ================= FORM ================= */
+
+.form-group {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: block;
+}
+
+/* Inputs */
+
+.form-group input {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid #333;
+  background: #111;
+  color: white;
+  font-size: 0.95rem;
+  transition: 0.3s ease;
+}
+
+.form-group input:focus {
+  border: 1px solid var(--ferrari-red);
+  box-shadow: 0 0 20px rgba(225,6,0,0.4);
+  outline: none;
+}
+
+.form-group input::placeholder {
+  color: var(--light-text);
+}
+
+/* ================= BUTTON ================= */
+
+.signup-button {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  color: white;
+
+  background: var(--ferrari-red);
+  transition: 0.3s ease;
+}
+
+.signup-button:hover {
+  background: var(--dark-red);
+  box-shadow: 0 0 30px rgba(225,6,0,0.6);
+  transform: translateY(-3px);
+}
+
+.signup-button:active {
+  transform: scale(0.98);
+}
+
+/* ================= ERROR ================= */
+
+.error-message {
+  background: rgba(225,6,0,0.1);
+  border: 1px solid var(--ferrari-red);
+  color: var(--ferrari-red);
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+}
+
+/* ================= LINKS ================= */
+
+.signup-container p {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: var(--light-text);
+}
+
+.signup-container a {
+  color: var(--ferrari-red);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signup-container a:hover {
+  text-decoration: underline;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 480px) {
+  .signup-container {
+    padding: 2.5rem 2rem;
+  }
+
+  .signup-title {
+    font-size: 1.8rem;
+  }
+}

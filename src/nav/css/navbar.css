@@ -1,0 +1,85 @@
+/* ================= NAVBAR ================= */
+
+.main-nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 80px;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  transition: 0.3s ease;
+}
+
+.main-nav.scrolled {
+  background: rgba(0, 0, 0, 0.9);
+  box-shadow: 0 8px 25px rgba(225, 6, 0, 0.2);
+}
+
+.logo h2 {
+  color: white;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #E10600;
+}
+
+.menu-link ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.menu-link ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+}
+
+.menu-link ul li a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -5px;
+  background: #E10600;
+  transition: 0.3s;
+}
+
+.menu-link ul li a:hover::after,
+.active-link::after {
+  width: 100%;
+}
+
+.login-button,
+.logout-button {
+  padding: 8px 18px;
+  border-radius: 30px;
+  background: #E10600;
+  color: white !important;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login-button:hover,
+.logout-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(225, 6, 0, 0.4);
+}
+
+/* Push content below fixed navbar */
+body {
+  padding-top: 80px;
+}

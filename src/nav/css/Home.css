@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Montserrat:wght@400;500;600&display=swap');
+
+:root {
+  --ferrari-red: #E10600;
+  --dark-red: #B30000;
+  --black: #0b0b0b;
+  --soft-black: #151515;
+  --white: #ffffff;
+  --grey: #2a2a2a;
+}
+
+/* ===== GLOBAL ===== */
+
+.home-container {
+  font-family: 'Montserrat', sans-serif;
+  background: var(--black);
+  color: var(--white);
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero-section {
+  min-height: calc(100vh - 80px); /* adjust if navbar height differs */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+
+  background:
+    radial-gradient(circle at center, rgba(225,6,0,0.25), transparent 60%),
+    linear-gradient(180deg, #000000 0%, #0f0f0f 100%);
+}
+
+.hero-content {
+  max-width: 900px;
+  margin: auto;
+}
+
+.hero-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 4rem;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 25px;
+  letter-spacing: -1px;
+}
+
+.hero-title span {
+  display: block;
+  color: var(--ferrari-red);
+  text-shadow: 0 0 25px rgba(225,6,0,0.6);
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #bbbbbb;
+  margin-bottom: 50px;
+  line-height: 1.8;
+}
+
+/* ================= BUTTONS ================= */
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  padding: 18px 55px;
+  border-radius: 60px;
+  border: none;
+  background: var(--ferrari-red);
+  color: white;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 0 25px rgba(225,6,0,0.6);
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px rgba(225,6,0,0.9);
+}
+
+.btn-secondary {
+  padding: 18px 55px;
+  border-radius: 60px;
+  border: 2px solid var(--ferrari-red);
+  background: transparent;
+  color: white;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background: var(--ferrari-red);
+}
+
+/* ================= FEATURES ================= */
+
+.features-section {
+  padding: 120px 20px;
+  background: var(--soft-black);
+  text-align: center;
+}
+
+.section-header h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.8rem;
+  margin-bottom: 60px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+.feature-card {
+  background: var(--grey);
+  padding: 50px 30px;
+  border-radius: 16px;
+  transition: 0.4s;
+  border: 1px solid transparent;
+}
+
+.feature-card:hover {
+  transform: translateY(-12px);
+  border: 1px solid var(--ferrari-red);
+  box-shadow: 0 0 40px rgba(225,6,0,0.25);
+}
+
+.feature-icon {
+  font-size: 3rem;
+  color: var(--ferrari-red);
+  margin-bottom: 20px;
+}
+
+.feature-card p {
+  color: #bbbbbb;
+  line-height: 1.6;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.4rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .section-header h2 {
+    font-size: 2rem;
+  }
+}

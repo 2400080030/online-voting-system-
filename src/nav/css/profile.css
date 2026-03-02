@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Montserrat:wght@400;500;600&display=swap');
+
+:root {
+  --ferrari-red: #E10600;
+  --dark-red: #B30000;
+  --black: #0b0b0b;
+  --soft-black: #151515;
+  --grey: #2a2a2a;
+  --white: #ffffff;
+  --light-text: #bbbbbb;
+}
+
+/* ================= PAGE WRAPPER ================= */
+
+.profile-page-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+  min-height: calc(100vh - 80px);
+
+  background:
+    radial-gradient(circle at center, rgba(225,6,0,0.2), transparent 60%),
+    linear-gradient(180deg, #000000 0%, #0f0f0f 100%);
+
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* ================= MAIN CARD ================= */
+
+.profile-container {
+  background: var(--grey);
+  padding: 3rem;
+  border-radius: 18px;
+  width: 100%;
+  max-width: 750px;
+
+  border: 1px solid transparent;
+  transition: 0.4s ease;
+}
+
+.profile-container:hover {
+  border: 1px solid var(--ferrari-red);
+  box-shadow: 0 0 40px rgba(225,6,0,0.25);
+}
+
+/* ================= HEADER ================= */
+
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid #333;
+  padding-bottom: 2rem;
+}
+
+.profile-picture {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+
+  border: 3px solid var(--ferrari-red);
+  box-shadow: 0 0 25px rgba(225,6,0,0.5);
+  background: #111;
+}
+
+.profile-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+.profile-title span {
+  color: var(--ferrari-red);
+  text-shadow: 0 0 20px rgba(225,6,0,0.6);
+}
+
+/* ================= UPLOAD SECTION ================= */
+
+.profile-upload-section {
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 14px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.profile-upload-section:hover {
+  border: 1px solid var(--ferrari-red);
+  box-shadow: 0 0 30px rgba(225,6,0,0.2);
+}
+
+.profile-upload-section h3 {
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 1.5rem;
+}
+
+/* File Button */
+
+.profile-upload-section input[type="file"] {
+  color: var(--light-text);
+}
+
+.profile-upload-section input[type="file"]::file-selector-button {
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  background: var(--ferrari-red);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.profile-upload-section input[type="file"]::file-selector-button:hover {
+  background: var(--dark-red);
+  box-shadow: 0 0 20px rgba(225,6,0,0.6);
+}
+
+/* Upload Button */
+
+.profile-upload-section button {
+  margin-top: 15px;
+  background: var(--ferrari-red);
+  border: none;
+  padding: 12px 30px;
+  border-radius: 40px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.profile-upload-section button:hover:not(:disabled) {
+  background: var(--dark-red);
+  box-shadow: 0 0 25px rgba(225,6,0,0.5);
+}
+
+.profile-upload-section button:disabled {
+  background: #333;
+  cursor: not-allowed;
+}
+
+/* ================= MESSAGES ================= */
+
+.error-message {
+  color: var(--ferrari-red);
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.info-message {
+  color: #22c55e;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+/* ================= DETAILS ================= */
+
+.profile-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.3rem 0.6rem;
+  border-bottom: 1px solid #333;
+  font-size: 0.95rem;
+}
+
+.detail-item:last-child {
+  border-bottom: none;
+}
+
+.detail-item strong {
+  color: var(--light-text);
+  font-weight: 600;
+}
+
+.detail-item span {
+  color: white;
+  font-weight: 500;
+  text-align: right;
+}
+
+/* Role Badge */
+
+.detail-item .user-role {
+  background: var(--ferrari-red);
+  padding: 5px 14px;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: capitalize;
+  box-shadow: 0 0 15px rgba(225,6,0,0.6);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .profile-container {
+    padding: 2rem;
+  }
+
+  .detail-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .detail-item span {
+    text-align: left;
+  }
+}
